@@ -1,0 +1,178 @@
+body 
+{
+  margin: 0;
+  font-family: Arial;
+   background: linear-gradient(to right, #4bafda, #097da4, #82daff);
+    color: black;
+  text-align: center;
+}
+
+p
+ {font-family:'Times New Roman', Times, serif; 
+font-size: 20px;}
+
+nav 
+{
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+}
+
+nav a 
+{
+  color: rgb(255, 255, 255);
+  margin: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {color:rgb(90, 90, 225);}
+
+em {font-weight: bold;}
+
+#bg-video {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero {
+  margin-top: 120px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #0080b7df;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+
+table {
+  margin: auto;
+  width: 80%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.253);
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid white;
+}
+
+
+input[type="radio"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+input[type="text"] 
+{
+    padding: 10px;
+    width: 220px;
+    border: 1px solid #cccccc00;
+    border-radius: 8px;
+}
+
+input[type="button"], button {
+    padding: 10px 20px;
+    background-color: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor:pointer;
+}
+
+input[type="button"]:hover 
+{
+    background-color: #3399ff;
+}
+textarea {background-color: white;}
+
+.weatherBox 
+{
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.358);
+    border: 2px solid #d9d9d929;
+    border-radius: 15px;
+    padding: 30px;
+    width: 350px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    margin: 40px auto;
+}
+
+.weatherItem 
+{
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #f9f9f952;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.bottomImage 
+{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    z-index: -1;
+    mask-image:
+        linear-gradient(to top,
+        black 70%,
+        transparent 100%);
+}
+
+.graph-container{
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    gap:30px;
+    height:300px;
+    margin-top:50px;
+}
+
+.graph-bar{
+    width:80px;
+    background-color:cyan;
+    text-align:center;
+    color:rgb(17, 17, 17);
+    font-size:22px;
+    padding-top:10px;
+    border-radius:10px 10px 0 0;
+    transition:0.4s;
+}
+
+.graph-bar:hover
+{
+    background-color:white;
+    color:black;
+    transform:scale(1.1);
+}
+
+.info-box{
+    width:70%;
+    margin:50px auto;
+    padding:30px;
+    border:3px solid white;
+    border-radius:20px;
+    text-align:center;
+}
+
+#weatherVideo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}

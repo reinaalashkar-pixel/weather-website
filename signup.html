@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="design.css">
+  <script>
+    function signUp() 
+    {
+  var name = document.getElementById("name").value;
+  var email = document.getElementById("email").value;
+  var password = document.getElementById("password").value;
+  var confirmPassword = document.getElementById("confirmPassword").value;
+  var message = document.getElementById("message");
+
+  if (name == "" || email == "" || password == "" || confirmPassword == "") {
+    message.innerHTML = "Please fill in all fields.";
+    message.style.color = "red";
+    return false;
+  }
+
+  if (password.length < 6) {
+    message.innerHTML = "Password must be at least 6 characters.";
+    message.style.color = "red";
+    return false;
+  }
+
+  if (password != confirmPassword) {
+    message.innerHTML = "Passwords do not match.";
+    message.style.color = "red";
+    return false;
+  }
+
+  localStorage.setItem("userName", name);
+  localStorage.setItem("userEmail", email);
+  localStorage.setItem("userPassword", password);
+
+  message.innerHTML = "Account created successfully!";
+  message.style.color = "green";
+
+  setTimeout(function() {
+    window.location.href = "signin.html";
+  }, 1000);
+
+  return false;
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <a href="HomePage.html">Home</a>
+  <a href="signin.html">Sign In</a>
+  <a href="signup.html">Sign Up</a>
+</nav>
+
+<div class="weatherBox">
+  <h2>Create Account</h2>
+
+  <form onsubmit="return signUp()">
+    <input type="text" id="name" placeholder="Full Name">
+    <br><br>
+
+    <input type="email" id="email" placeholder="Email">
+    <br><br>
+
+    <input type="password" id="password" placeholder="Password">
+    <br><br>
+
+    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+    <br><br>
+
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <p id="message"></p>
+
+  <p>Already have an account? <a href="signin.html">Sign In</a></p>
+</div>
+<footer>
+  <p>&copy; 2026 WeatherNow | Made by Lamitta & Reina</p>
+</footer>
+</body>
+</html>

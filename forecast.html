@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forecast-News</title>
+
+    <style type="text/css">
+    body{
+        background: linear-gradient(to right, #4bafda, #097da4, #82daff);
+        color: black;
+      }
+    </style>
+</head>
+<body>
+    <video autoplay loop id="bg-video">
+  <source src="forecast video/mtv.mp4" type="video/mp4" >
+    </video>
+
+<script>
+  var video = document.getElementById("bg-video");
+
+  function playVideo()
+  {
+    video.play();
+  }
+
+  function pauseVideo() 
+  {
+    video.pause();
+    window.alert("the video is paused");
+  }
+
+  function muteVideo() 
+  {
+    video.muted = true;
+    window.alert("the video is muted");
+  }
+
+  function unmuteVideo() 
+  {
+    video.muted = false;
+  }
+</script>
+
+<div class="video-controls">
+  <button onclick="playVideo()">▶ Play</button>
+  <button onclick="pauseVideo()">⏸ Pause</button>
+  <button onclick="muteVideo()">🔇 Mute</button>
+  <button onclick="unmuteVideo()">🔊 Unmute</button>
+</div>
+
+<h2>click here to get back to the <a href="HomePage.html">Home page</a></h2>
+
+<footer>
+  <p>&copy; 2026 WeatherNow | Made by Lamitta & Reina</p>
+</footer>
+
+</body>
+</html>
